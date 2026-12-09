@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NWSA</title>
+<meta name="description" content="North West Science Academy (NWSA), Tudun Yola, Kano. Raising disciplined minds and symbols of knowledge.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="preloader"><div class="ring"></div><img src="images/logo.jpg" alt="NWSA logo"></div>
+
+<div id="popup" class="modal" hidden>
+  <div class="box">
+    <button class="x" data-close aria-label="Close">&times;</button>
+    <h3>Resumption notice</h3>
+    <p><b>Teachers:</b> Monday, 4 January 2027<br><b>Students:</b> Monday, 11 January 2027</p>
+    <a class="btn" href="#admissions" data-close>Admissions open</a>
+  </div>
+</div>
+
+<header id="top">
+  <a class="brand" href="#home"><img src="images/logo.jpg" alt="NWSA logo"><span><b>NWSA</b><small>North West Science Academy</small></span></a>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#academics">Academics</a><a href="#admissions">Admissions</a><a href="#calendar">Calendar</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" aria-label="Toggle dark mode">&#9790;</button>
+  <button id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</header>
+
+<section id="home" class="hero">
+  <div class="slide on" style="background-image:url(images/hero-1.jpg)"></div>
+  <div class="slide" style="background-image:url(images/hero-2.jpg)"></div>
+  <div class="hero-text">
+    <h1>North West Science Academy</h1>
+    <p class="tag">Raising disciplined minds, shaping symbols of knowledge.</p>
+    <a class="btn" href="#admissions">Apply now</a> <a class="btn ghost" href="#contact">Visit us</a>
+  </div>
+</section>
+
+<section id="about" class="wrap">
+  <h2 class="rv">About NWSA</h2>
+  <div class="grid3">
+    <article class="card rv"><h3>Our story</h3><p>North West Science Academy is a young school in Tudun Yola, Kano, built on one idea: that learning and good character grow together. We are growing class by class, with the full range from Pre-Nursery to SS3 planned for the next academic session.</p></article>
+    <article class="card rv"><h3>Mission</h3><p>To nurture students through quality teaching, firm discipline and hands-on science, so that each one becomes a person the community looks to for knowledge.</p></article>
+    <article class="card rv"><h3>Vision</h3><p>To be a trusted centre of science and innovation in Northern Nigeria, producing confident, disciplined and responsible leaders.</p></article>
+  </div>
+  <blockquote class="rv"><p>We teach children to ask questions, to work hard and to behave with integrity. Come and see how your child can grow here.</p><cite>Principal's message (name to be added)</cite></blockquote>
+  <div class="counters rv">
+    <div><b data-to="15">0</b><span>Professional teachers</span></div>
+    <div><b data-to="200">0</b><span>Students</span></div>
+  </div>
+</section>
+
+<section id="academics" class="band">
+  <div class="wrap">
+    <h2 class="rv">Academics and student life</h2>
+    <p class="lead rv">Classes are offered from Pre-Nursery to SS3, with the complete range available from the next academic session.</p>
+    <div class="levels rv"><span>Pre-Nursery</span><span>Nursery</span><span>Primary 1-6</span><span>JSS 1-3</span><span>SS 1-3</span></div>
+    <h3 class="rv">Clubs and activities</h3>
+    <div class="grid4">
+      <div class="card rv"><h4>Science club</h4><p>Experiments, projects and fairs.</p></div>
+      <div class="card rv"><h4>Debate and press</h4><p>Public speaking and writing.</p></div>
+      <div class="card rv"><h4>Arts and crafts</h4><p>Drawing, design and making.</p></div>
+      <div class="card rv"><h4>Sports</h4><p>Teamwork, fitness and fair play.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="admissions" class="wrap">
+  <h2 class="rv">Admissions</h2>
+  <div class="grid3">
+    <article class="card rv"><h3>Requirements</h3><p>Every child sits an entrance exam and must score about 60% to be admitted into the desired class.</p></article>
+    <article class="card rv"><h3>Procedure</h3><ol><li>Take the entrance exam.</li><li>Register the child in our student database with the form below.</li></ol></article>
+    <article class="card rv"><h3>Fees</h3><p>Fees are printed out and available at the school reception office.</p></article>
+  </div>
+  <p class="center rv"><a class="btn" href="https://forms.gle/vnAmUqSaagjGh2EP9" target="_blank" rel="noopener">Open registration form</a></p>
+</section>
+
+<section id="calendar" class="band">
+  <div class="wrap">
+    <h2 class="rv">Academic calendar</h2>
+    <div class="cd rv"><p>Students resume in</p>
+      <div id="count"><div><b id="d">0</b>days</div><div><b id="h">0</b>hours</div><div><b id="m">0</b>minutes</div><div><b id="s">0</b>seconds</div></div>
+    </div>
+    <div class="cal rv"><h3>January 2027</h3><div id="grid"></div>
+      <p class="key"><span class="t"></span>Teachers resume, 4 Jan <span class="st"></span>Students resume, 11 Jan</p>
+      <p class="muted">More dates will be added soon.</p></div>
+  </div>
+</section>
+
+<section id="gallery" class="wrap">
+  <h2 class="rv">Gallery</h2>
+  <div class="gal rv">
+    <button data-src="images/gallery-2.jpg"><img src="images/gallery-2.jpg" alt="School front building" loading="lazy"></button>
+    <button data-src="images/gallery-1.jpg"><img src="images/gallery-1.jpg" alt="School reception and lounge" loading="lazy"></button>
+    <div class="soon">More photos coming soon</div>
+    <div class="soon">More photos coming soon</div>
+  </div>
+</section>
+
+<section id="reviews" class="band">
+  <div class="wrap">
+    <h2 class="rv">What parents say</h2>
+    <p class="muted center">Sample testimonials. Replace with real ones.</p>
+    <div class="slider rv" id="slider">
+      <figure class="t on"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>My daughter looks forward to school every morning, and her manners have improved.</blockquote><figcaption>Parent</figcaption></figure>
+      <figure class="t"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>The teachers are firm and caring. We see real progress in my son's science.</blockquote><figcaption>Parent</figcaption></figure>
+      <figure class="t"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div><blockquote>Clean campus, clear communication and a strong focus on discipline.</blockquote><figcaption>Parent</figcaption></figure>
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="wrap">
+  <h2 class="rv">Contact us</h2>
+  <div class="grid2">
+    <div class="card rv">
+      <p><b>Address</b><br>9th Avenue, Tudun Yola, Bajallabe, behind Northwest University, Gwale Local Government, Kano, Nigeria.</p>
+      <p><b>Phone</b><br><a href="tel:08023449696">08023449696</a></p>
+      <p><b>Email</b><br><span class="muted">Coming soon</span></p>
+    </div>
+    <div class="map rv"><span>Google Map coming soon</span></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><b>North West Science Academy (NWSA)</b><br>Raising disciplined minds, shaping symbols of knowledge.</div>
+    <div>9th Avenue, Tudun Yola, Bajallabe, Kano<br><a href="tel:08023449696">08023449696</a></div>
+    <div>Social media: coming soon <br/> <a href="https://sites.google.com/view/northwestscienceacademy">Admin</a> </div>
+  </div>
+  <p class="copy">&copy; <span id="yr">2026</span> North West Science Academy. All rights reserved.</p>
+</footer>
+
+<button id="up" aria-label="Back to top" hidden>&uarr;</button>
+<div id="lb" class="modal" hidden><button class="x" data-close aria-label="Close">&times;</button><button class="nv p" aria-label="Previous">&#8249;</button><img alt=""><button class="nv n" aria-label="Next">&#8250;</button></div>
+<script src="js/script.js"></script>
+</body>
+</html>
